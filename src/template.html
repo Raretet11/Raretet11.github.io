@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru" data-eff="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="{{DESCRIPTION}}" data-en-content="{{DESCRIPTION_EN}}">
+<title data-en="{{TITLE_EN}}">{{TITLE}}</title>
+<link rel="alternate" hreflang="ru" href="./index.html">
+<link rel="alternate" hreflang="en" href="./index.html?lang=en">
+<link rel="stylesheet" href="./assets/styles.css">
+<link rel="stylesheet" href="./assets/portfolio.css">
+<style>{{LOCAL_FONTS}}</style>
+<script src="./assets/language-switch.js" defer></script>
+<script src="./assets/hero-typing.js" defer></script>
+<script src="./assets/background.js" defer></script>
+<script src="./assets/main.js" defer></script>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<svg class="section-connector" aria-hidden="true" focusable="false">
+  <defs>
+    <mask id="section-connector-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%">
+      <rect width="100%" height="100%" fill="white"/>
+      <path fill="black"/>
+    </mask>
+  </defs>
+  <g mask="url(#section-connector-mask)"></g>
+</svg>
+
+<nav class="nav" aria-label="Разделы резюме" data-en-aria-label="Resume sections">
+  <ul class="section-links" id="toc" role="list">
+{{NAV}}
+  </ul>
+</nav>
+
+<main>
+  <header class="hero" id="profile" aria-labelledby="profile-title" tabindex="-1">
+    <div class="page-controls">
+      <div class="pinned-actions">
+        <a class="button primary" href="#contacts" data-en="Contact">Связаться</a>
+        <a class="button" href="./resume.pdf" download data-en="Download PDF">Скачать PDF</a>
+      </div>
+      <nav class="languages" aria-label="Язык сайта" data-en-aria-label="Site language">
+        <a href="./index.html" lang="ru" hreflang="ru" aria-label="Русский" aria-current="page">RU</a>
+        <a href="./index.html?lang=en" lang="en" hreflang="en" aria-label="English">EN</a>
+      </nav>
+      <div class="themes" id="themes" role="group" aria-label="Цветовая тема" data-en-aria-label="Color theme" hidden>
+        <button type="button" data-m="light" aria-label="Светлая тема" title="Светлая тема" data-en-aria-label="Light theme" data-en-title="Light theme" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+        <button type="button" data-m="dark" aria-label="Тёмная тема" title="Тёмная тема" data-en-aria-label="Dark theme" data-en-title="Dark theme" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>
+        <button type="button" data-m="system" aria-label="Системная тема" title="Системная тема" data-en-aria-label="System theme" data-en-title="System theme" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M12 16v4M8 20h8"/></svg></button>
+      </div>
+    </div>
+    <div class="col">
+      <div class="hero-copy">
+        <p class="eyebrow" data-en="{{FOCUS_EN}}">{{FOCUS}}</p>
+        <h1 id="profile-title"><span data-en="{{GIVEN_EN}}">{{GIVEN}}</span> <em class="surname" data-mistyped="{{MISTYPED}}" data-en-data-mistyped="{{MISTYPED_EN}}"><span class="surname-text" data-en="{{FAMILY_EN}}">{{FAMILY}}</span><span class="surname-typing" aria-hidden="true" hidden><span class="surname-prefix"></span><span class="surname-tail"><span class="surname-letter"></span><span class="surname-cursor"></span></span></span></em></h1>
+        <p class="summary" data-en="{{ABOUT_EN}}">{{ABOUT}}</p>
+        <div class="actions">
+          <a class="button primary" href="#contacts" data-en="Get in touch">Связаться</a>
+          <a class="button" href="#projects" data-en="View projects">Смотреть проекты</a>
+          <a class="button" href="./resume.pdf" download data-en="Download PDF">Скачать PDF-версию</a>
+        </div>
+      </div>
+      <dl class="profile-details">
+        <div><dt data-en="Location">Город</dt><dd data-en="{{CITY_EN}}">{{CITY}}</dd></div>
+      </dl>
+    </div>
+  </header>
+
+{{SECTIONS}}
+</main>
+</body>
+</html>
